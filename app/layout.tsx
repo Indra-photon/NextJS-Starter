@@ -12,6 +12,7 @@ import {
   SignedOut,
   UserButton,
 } from '@clerk/nextjs'
+import { UserSync } from "@/components/UserSync";
 
 
 const geistSans = Geist({
@@ -110,6 +111,7 @@ export default function RootLayout({
             </SignedIn>
           </header> */}
         <NavBar />
+        <UserSync />
         {children}
         <GoogleTagManager gtmId="Your GTM ID" />
         <Toaster position="top-right" />
